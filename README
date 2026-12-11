@@ -1,0 +1,48 @@
+# AI Personal Study Assistant Agent 🤖
+
+## About the Project
+This project is a beginner-friendly AI Agent built using Python. It demonstrates how an agent can use tools, APIs and memory to perform tasks.
+
+## Key Features
+- Calculator tool
+- External API integration
+- Memory management
+- State management
+- Multiple tool selection
+
+## Technologies Used
+- Python
+- Google Colab
+- REST API
+- LangChain
+
+## Agent Workflow
+1. Understand Task
+2. Decide Action
+3. Use Tool
+4. Process Result
+5. Respond
+
+## How to Run
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the program:
+
+```bash
+python agent.py
+```
+
+## Learning Outcomes
+- Understanding AI Agents
+- Function and tool calling
+- API integration
+- Memory and state management
+- Agent safety and limitations
+
+## Author
+Your Name
